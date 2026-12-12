@@ -1,1 +1,2 @@
 # 175A_Final_Project
+There was a good amount of context on the packet that I was unfamiliar with, so a fair amount of AI consultation was involved that allowed me grasp the new terminology and notations. For the MATLAB program, due to time constraints and efficiency, AI was often cited. On the other hand, in terms of answering the questions (while using a bit of assistance from AI) and the formatting of the project, I personally drafted them on Google Docs prior to converting them to LaTeX form.
